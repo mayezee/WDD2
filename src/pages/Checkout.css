@@ -1,0 +1,48 @@
+.checkout-page {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+.checkout-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  border: 2px solid #f0d5e6;
+  padding: 1.2rem;
+  border-radius: 16px;
+  background: #fff5f9;
+}
+.checkout-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  font-weight: 500;
+}
+.checkout-form input,
+.checkout-form textarea {
+  padding: 0.65rem;
+  border: 2px solid #f0d5e6;
+  border-radius: 10px;
+  font-size: 1rem;
+  background: #fff;
+  transition: border-color 0.3s ease;
+}
+
+.checkout-form input:focus,
+.checkout-form textarea:focus {
+  outline: none;
+  border-color: #ff69b4;
+  box-shadow: 0 0 0 3px rgba(255, 105, 180, 0.1);
+}
+.checkout-form textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+.alert-success {
+  margin-top: 1rem;
+  padding: 0.75rem;
+  border-radius: 10px;
+  background: #ffe4f0;
+  color: #6b3b6b;
+  border: 2px solid #ffb3d9;
+}
